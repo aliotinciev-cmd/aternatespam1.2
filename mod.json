@@ -1,0 +1,37 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"id": "yazecko.alternate-spam",
+	"name": "Wave Assist",
+	"version": "v2.0.0",
+	"developer": "yazecko",
+	"description": "Помощник для волны: предсказывает траекторию и сам держит/отпускает, чтобы не врезаться.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Включить",
+			"default": false
+		},
+		"lookahead": {
+			"type": "int",
+			"name": "Дальность просчёта",
+			"description": "Сколько юнитов вперёд смотреть.",
+			"default": 120,
+			"min": 40,
+			"max": 300,
+			"control": { "slider": true }
+		},
+		"margin": {
+			"type": "float",
+			"name": "Запас до блока",
+			"description": "Больше значит безопаснее, но может не пролезть в узкие места.",
+			"default": 2.0,
+			"min": 0.0,
+			"max": 8.0,
+			"control": { "slider": true }
+		}
+	}
+}
